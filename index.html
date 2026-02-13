@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <title>Be My Valentine?</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;600;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-effects"></div>
+    <div class="container glass">
+        <div id="question-container">
+            <h1 class="bounce-text">Will you be my Valentine? <span class="emoji">💖</span></h1>
+            <div class="gif-container">
+                <img src="https://media.giphy.com/media/BEob5qwFkSJ7G/giphy.gif" alt="Cute teary cat" class="cute-gif"
+                    onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=&quot;font-size:80px;padding:20px;&quot;>🥺💕</div>';">
+            </div>
+            <div class="buttons">
+                <button id="yes-btn" class="btn yes-btn">Yes, I'd love to!</button>
+                <button id="no-btn" class="btn no-btn">No</button>
+            </div>
+        </div>
+
+        <div id="success-container" class="hidden">
+            <div class="heart-3d-container">
+                <div class="heart-3d"></div>
+            </div>
+            <h1 class="romantic-text">YAY! I knew it! <span class="emoji">❤️</span></h1>
+            <div class="image-container">
+                <img src="https://media.giphy.com/media/M90mJvfWfd5mbUuULX/giphy.gif" alt="Happy Cat" class="happy-gif"
+                    onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=&quot;font-size:80px;padding:20px;&quot;>😻💖</div>';">
+            </div>
+            <p class="love-note">
+                I can't wait to spend this special day with you. <br>
+                I love you so much! 🌹
+            </p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
